@@ -201,6 +201,10 @@
 - **转存日志**：每次执行都有详细记录，成功了哪些、失败了哪些一目了然
 
 <p align="center"><img src="assets/images/docs/af-create-task.png" alt="自动追更-新建任务" width="680" /></p>
+<p align="center"><img src="assets/images/docs/af-batch-import.png" alt="批量导入追更任务" width="680" /></p>
+<p align="center"><img src="assets/images/docs/af-large-sync.png" alt="大文件同步" width="720" /></p>
+<p align="center"><img src="assets/images/docs/af-large-sync-new.png" alt="新建大文件同步" width="680" /></p>
+<p align="center"><img src="assets/images/docs/af-sync-shares.png" alt="同步分享" width="720" /></p>
 
 ### 📅 追剧日历 — 电视剧 / 动漫 / 综艺排期一览
 
@@ -244,6 +248,9 @@
 - 存储空间：实时显示已用容量和总容量
 
 <p align="center"><img src="assets/images/docs/fb-main.png" alt="文件浏览与管理" width="720" /></p>
+<p align="center"><img src="assets/images/docs/fb-favorites.png" alt="常用文件夹" width="720" /></p>
+<p align="center"><img src="assets/images/docs/fb-detail.png" alt="文件详情" width="680" /></p>
+<p align="center"><img src="assets/images/docs/fb-transfer.png" alt="传输管理" width="720" /></p>
 
 ### 🚀 跨盘互传 — 网盘之间直接搬家
 
@@ -311,6 +318,10 @@
 
 > 📖 完整操作见官网文档：[媒体库](https://syncpan.top/docs/media-library)
 
+<p align="center"><img src="assets/images/docs/ml-main.png" alt="媒体库作品墙" width="720" /></p>
+<p align="center"><img src="assets/images/docs/ml-scrape.png" alt="作品刮削" width="720" /></p>
+<p align="center"><img src="assets/images/docs/ml-work-detail.png" alt="作品详情：封面、标签与不刮削" width="720" /></p>
+
 ### 📣 自动发帖
 
 把媒体库里的作品按你配置的节奏发到自己的账号上：选作品、选目标（群 / 吧 / 主页 / 频道 / 空间）、设间隔与时段，后台按轮次发送，每条都留发送记录。
@@ -326,6 +337,11 @@
 
 > 📖 完整操作见官网文档：[自动发帖](https://syncpan.top/docs/auto-post)
 
+<p align="center"><img src="assets/images/docs/ap-accounts.png" alt="发帖账号管理" width="720" /></p>
+<p align="center"><img src="assets/images/docs/ap-template.png" alt="发帖模板编辑" width="720" /></p>
+<p align="center"><img src="assets/images/docs/ap-task.png" alt="自动发帖任务" width="720" /></p>
+<p align="center"><img src="assets/images/docs/ap-manual.png" alt="手动发帖" width="680" /></p>
+
 ### 💬 群组管理
 
 在「文件浏览」页内切换到「群组管理」页签，直接收发网盘群消息、翻好友列表、查看群成员与群文件（SVIP）。
@@ -338,6 +354,8 @@
 - **多账号**：页头切换账号，与文件浏览页签状态互不影响
 
 > 📖 完整操作见官网文档：[群组管理](https://syncpan.top/docs/group)
+
+<p align="center"><img src="assets/images/docs/gp-main.png" alt="群组管理" width="720" /></p>
 
 ### 📦 批量转存 — 多链接批量转存 / 多账号分发
 
@@ -519,6 +537,11 @@
 - 应用内可发送测试消息验证连通，应用启动自动恢复连接，无需每次手动开启
 - 接入 AI 模型后，可理解自然语言指令（需在「设置」中配置）
 
+<p align="center"><img src="assets/images/docs/bot-tab.png" alt="搜剧机器人页签" width="720" /></p>
+<p align="center"><img src="assets/images/docs/bot-relay.png" alt="机器人公共设置与回复模式" width="720" /></p>
+<p align="center"><img src="assets/images/docs/bot-qq-bind.png" alt="QQ 机器人扫码绑定" width="560" /></p>
+<p align="center"><img src="assets/images/docs/bot-wechat-bind.png" alt="微信机器人扫码绑定" width="560" /></p>
+
 ### 🔔 通知推送
 
 任务完成或出现异常时，自动通过你配置的渠道推送通知，事件粒度独立开关（追更成功/失败/链接失效等按需开启）。
@@ -653,6 +676,8 @@ SyncPan 核心功能**完全免费**，会员解锁更强生产力：
 ## 下载安装 — 免费网盘管理工具下载
 
 > 🚀 推荐前往 [**官网下载页**](https://syncpan.top/download/) 下载（国内访问更快，附安装教程）；也可在 [Releases 页面](https://github.com/mqflive/syncpan-release/releases/latest) 下载最新版本。
+
+<p align="center"><img src="assets/images/docs/qs-download-page.png" alt="官网下载页" width="720" /></p>
 
 ### Windows
 
